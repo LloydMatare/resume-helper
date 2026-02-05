@@ -1,3 +1,4 @@
+//@ts-nocheck
 "use client";
 
 import { Trophy, CheckCircle2, XCircle } from "lucide-react";

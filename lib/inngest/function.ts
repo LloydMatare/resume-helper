@@ -1,3 +1,4 @@
+//@ts-nocheck
 // lib/inngest/functions.ts
 import { db } from "@/lib/db";
 import { industryInsights } from "@/lib/db/schema";

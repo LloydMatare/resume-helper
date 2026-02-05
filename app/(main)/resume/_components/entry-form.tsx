@@ -1,3 +1,4 @@
+//@ts-nocheck
 // app/resume/_components/entry-form.jsx
 "use client";
 

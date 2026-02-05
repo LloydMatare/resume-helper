@@ -8,9 +8,6 @@ import {
   timestamp,
   json,
   real,
-  boolean,
-  serial,
-  pgEnum,
 } from "drizzle-orm/pg-core";
 import { relations } from "drizzle-orm";
 
